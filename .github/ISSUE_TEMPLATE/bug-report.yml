@@ -1,0 +1,32 @@
+name: Bug 反馈
+description: 适配插件运行异常（不确定归属时在此提交，确定插件请到对应仓库）
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: plugin
+    attributes:
+      label: 插件名与版本
+      placeholder: 如 GSit 3.9.0（build-4）
+    validations:
+      required: true
+  - type: input
+    id: lmili
+    attributes:
+      label: LMili 版本
+      placeholder: 如 26.3
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 怎么操作会触发，越具体越好
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: 日志 / 报错
+      description: 粘贴相关日志片段，勿含密码等敏感信息
+      render: shell

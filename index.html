@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LMili-plugins · LMili 适配插件索引</title>
+<meta name="description" content="已适配 LMili 统一调度的开源插件索引：仓库、原仓与下载指引。">
+<style>
+:root{--bg:#faf9f7;--surface:#fff;--text:#23201c;--muted:#6f6a61;--border:#e6e1d8;--accent:#5b5bd6;--chip:#efedf8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17171c;--surface:#202027;--text:#eceaf2;--muted:#a3a0b0;--border:#33333e;--accent:#9d9df5;--chip:#2a2a38}}
+:root[data-theme=dark]{--bg:#17171c;--surface:#202027;--text:#eceaf2;--muted:#a3a0b0;--border:#33333e;--accent:#9d9df5;--chip:#2a2a38}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px 64px}
+header{padding:56px 0 8px;display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+h1{font-size:clamp(28px,5vw,40px);margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);max-width:640px;margin:0}
+#theme{flex:none;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 16px;cursor:pointer;font-size:14px}
+#theme:active{transform:scale(.97)}
+.tools{position:sticky;top:0;background:var(--bg);padding:20px 0 14px;z-index:2}
+#q{width:100%;padding:13px 18px;font-size:16px;border:1px solid var(--border);border-radius:14px;background:var(--surface);color:var(--text);outline:none}
+#q:focus{border-color:var(--accent)}
+.count{color:var(--muted);font-size:14px;margin:10px 2px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:8px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:8px;transition:transform .15s ease,border-color .15s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card h2{margin:0;font-size:19px;word-break:break-word}
+.desc{color:var(--muted);margin:0;flex:1}
+.chip{align-self:flex-start;background:var(--chip);color:var(--accent);border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:600}
+.links{display:flex;gap:14px;flex-wrap:wrap;font-size:14.5px;padding-top:6px;border-top:1px solid var(--border)}
+.empty{color:var(--muted);text-align:center;padding:48px 0;display:none}
+section{margin-top:48px}
+section h2{font-size:22px;margin:0 0 10px}
+section p,section li{color:var(--muted)}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--border);color:var(--muted);font-size:14px;display:flex;gap:16px;flex-wrap:wrap}
+@media (max-width:560px){.grid{grid-template-columns:1fr}header{padding-top:36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>LMili 适配插件</h1>
+    <p class="sub">已适配 <a href="https://github.com/MiliMCL/LMili">LMili</a> 统一调度的开源插件移植版。
+    调度走统一调度、禁止自建线程，通用插件在 <code>lmili.json</code> 声明主类供 LMili 检查。
+    到对应仓库 Releases 下载 jar，放入服务端 <code>plugins/</code> 即可。</p>
+  </div>
+  <button id="theme" type="button" aria-label="切换深浅色">深色</button>
+</header>
+
+<div class="tools">
+  <input id="q" type="search" placeholder="搜索插件名、用途或协议…" autocomplete="off">
+  <p class="count" id="count"></p>
+</div>
+
+<main class="grid" id="grid"></main>
+<p class="empty" id="empty">没有匹配的插件。换个关键词，或到索引仓库提适配请求。</p>
+
+<section>
+  <h2>提交 Issue</h2>
+  <p>插件 bug 请到对应插件仓库提交，写清 LMili 版本、插件版本、复现步骤与日志；
+  不确定归属时到<a href="https://github.com/LMili-plugins/index/issues/new?template=bug-report.yml">索引仓库</a>用 Bug 模板提交。
+  想让某个插件被适配，用<a href="https://github.com/LMili-plugins/index/issues/new?template=plugin-request.yml">适配请求</a>模板，
+  附原仓库链接、协议与用途说明，优先 MIT / GNU 协议。</p>
+</section>
+
+<section>
+  <h2>索引收录</h2>
+  <p>新插件通过 PR 或 Issue 进入索引。收录标准：开源协议并保留原 LICENSE 与署名；
+  统一调度、禁止自建线程；通用插件声明 <code>mainClass</code>；声明 <code>folia-supported</code> 与
+  <code>mili-supported</code>；仓库带 CI 且发布页至少一个可用 jar；
+  <code>README-LMili.md</code> 写清改动、限制与验证口径。</p>
+</section>
+
+<footer>
+  <a href="https://github.com/LMili-plugins">组织主页</a>
+  <a href="https://github.com/MiliMCL/LMili">LMili 核心</a>
+  <a href="https://github.com/MiliMCL/LMili-Plugin-Template">插件模板</a>
+  <a href="https://github.com/LMili-plugins/index">索引仓库</a>
+</footer>
+</div>
+
+<script>
+const PLUGINS=[
+["AdvancedBan","封禁/禁言管理","GPL-3.0","DevLeoko/AdvancedBan"],
+["ChestSort","箱子自动整理","GPL-3.0","mfnalex/ChestSort"],
+["Chunky","区块预生成","GPL-3.0","pop4959/Chunky"],
+["DecentHolograms","全息显示","GPL-3.0","DecentSoftware-eu/DecentHolograms"],
+["ExcellentCrates","抽奖箱（需适配版 nightcore）","GPL-3.0","nulli0n/ExcellentCrates-spigot"],
+["GSit","坐下/躺下动作","GPL-3.0","Gecolay/GSit"],
+["LagMonitor","服务器性能监控","MIT","TuxCoding/LagMonitor"],
+["Minepacks","背包扩容","GPL-3.0","GeorgH93/Minepacks"],
+["NoteBlockAPI","音符盒音乐 API","LGPL-3.0","koca2000/NoteBlockAPI"],
+["Pl3xMap","网页地图","MIT","granny/Pl3xMap"],
+["TradeSystem","玩家交易","MIT","erikzimmermann/TradeSystem"],
+["WorldGuardExtraFlags","WorldGuard 额外区域标志","MIT","aromaa/WorldGuardExtraFlags"],
+["minecraft-prometheus-exporter","Prometheus 指标导出","MIT","sladkoff/minecraft-prometheus-exporter"],
+["nightcore","ExcellentCrates 前置库","GPL-3.0","nulli0n/nightcore-spigot"]
+];
+const grid=document.getElementById('grid'),q=document.getElementById('q'),
+count=document.getElementById('count'),empty=document.getElementById('empty');
+function render(list){
+  grid.innerHTML=list.map(([name,desc,license,upstream])=>
+   `<article class="card"><h2>${name}</h2><span class="chip">${license}</span>`+
+   `<p class="desc">${desc}</p><nav class="links">`+
+   `<a href="https://github.com/LMili-plugins/${name}">适配仓库</a>`+
+   `<a href="https://github.com/LMili-plugins/${name}/releases">下载 jar</a>`+
+   `<a href="https://github.com/${upstream}">原仓库</a></nav></article>`).join('');
+  count.textContent=`共 ${list.length} 个插件`;
+  empty.style.display=list.length?'none':'block';
+}
+render(PLUGINS);
+q.addEventListener('input',()=>{
+  const s=q.value.trim().toLowerCase();
+  render(PLUGINS.filter(p=>p.join(' ').toLowerCase().includes(s)));
+});
+const btn=document.getElementById('theme'),root=document.documentElement;
+function syncBtn(){btn.textContent=(root.dataset.theme==='dark'||
+ (!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches))?'浅色':'深色';}
+btn.addEventListener('click',()=>{
+  const dark=root.dataset.theme==='dark'||
+   (!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
+  root.dataset.theme=dark?'light':'dark';syncBtn();
+});
+syncBtn();
+</script>
+</body>
+</html>
