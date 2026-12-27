@@ -111,16 +111,18 @@ const PLUGINS=[
 ["TradeSystem","玩家交易","MIT","erikzimmermann/TradeSystem"],
 ["ViaBackwards","旧版本客户端连接新版本服务端（需适配版 ViaVersion）","GPL-3.0","ViaVersion/ViaBackwards"],
 ["ViaVersion","新版本客户端连接旧版本服务端","GPL-3.0","ViaVersion/ViaVersion"],
-["WorldGuardExtraFlags","WorldGuard 额外区域标志","MIT","aromaa/WorldGuardExtraFlags"]
+["WorldGuardExtraFlags","WorldGuard 额外区域标志","MIT","aromaa/WorldGuardExtraFlags"],
+["CraftEngine","自定义物品/方块/家具与资源包","GPL-3.0","Xiao-MoMi/craft-engine","craft-engine-lmili"],
+["Vault 2.0","经济/权限 API 前置（Vault 继任）","见原仓库","shalom25/Vault2.0","vault2.0"]
 ];
 const grid=document.getElementById('grid'),q=document.getElementById('q'),
 count=document.getElementById('count'),empty=document.getElementById('empty');
 function render(list){
-  grid.innerHTML=list.map(([name,desc,license,upstream])=>
+  grid.innerHTML=list.map(([name,desc,license,upstream,repo=name])=>
    `<article class="card"><h2>${name}</h2><span class="chip">${license}</span>`+
    `<p class="desc">${desc}</p><nav class="links">`+
-   `<a href="https://github.com/LMili-plugins/${name}">适配仓库</a>`+
-   `<a href="https://github.com/LMili-plugins/${name}/releases">下载 jar</a>`+
+   `<a href="https://github.com/LMili-plugins/${repo}">适配仓库</a>`+
+   `<a href="https://github.com/LMili-plugins/${repo}/releases">下载 jar</a>`+
    `<a href="https://github.com/${upstream}">原仓库</a></nav></article>`).join('');
   count.textContent=list.length===PLUGINS.length?`共 ${PLUGINS.length} 个插件`:`找到 ${list.length} 个（共 ${PLUGINS.length} 个）`;
   empty.style.display=list.length?'none':'block';

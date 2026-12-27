@@ -37,6 +37,8 @@ LMili 稳定后，适配改动将以 PR 形式回馈各插件原仓库。
 | TradeSystem | 玩家交易 | MIT | [erikzimmermann/TradeSystem](https://github.com/erikzimmermann/TradeSystem) | [LMili-plugins/TradeSystem](https://github.com/LMili-plugins/TradeSystem) | [Releases](https://github.com/LMili-plugins/TradeSystem/releases) |
 | ViaBackwards | 旧版本客户端连接新版本服务端（需适配版 ViaVersion） | GPL-3.0 | [ViaVersion/ViaBackwards](https://github.com/ViaVersion/ViaBackwards) | [LMili-plugins/ViaBackwards](https://github.com/LMili-plugins/ViaBackwards) | [Releases](https://github.com/LMili-plugins/ViaBackwards/releases) |
 | ViaVersion | 新版本客户端连接旧版本服务端 | GPL-3.0 | [ViaVersion/ViaVersion](https://github.com/ViaVersion/ViaVersion) | [LMili-plugins/ViaVersion](https://github.com/LMili-plugins/ViaVersion) | [Releases](https://github.com/LMili-plugins/ViaVersion/releases) |
+| CraftEngine | 自定义物品/方块/家具与资源包 | GPL-3.0 | [Xiao-MoMi/craft-engine](https://github.com/Xiao-MoMi/craft-engine) | [LMili-plugins/craft-engine-lmili](https://github.com/LMili-plugins/craft-engine-lmili) | [Releases](https://github.com/LMili-plugins/craft-engine-lmili/releases) |
+| Vault 2.0 | 经济/权限 API 前置（Vault 继任） | 见原仓库 | [shalom25/Vault2.0](https://github.com/shalom25/Vault2.0) | [LMili-plugins/vault2.0](https://github.com/LMili-plugins/vault2.0) | [Releases](https://github.com/LMili-plugins/vault2.0/releases) |
 | WorldGuardExtraFlags | WorldGuard 额外区域标志 | MIT | [aromaa/WorldGuardExtraFlags](https://github.com/aromaa/WorldGuardExtraFlags) | [LMili-plugins/WorldGuardExtraFlags](https://github.com/LMili-plugins/WorldGuardExtraFlags) | [Releases](https://github.com/LMili-plugins/WorldGuardExtraFlags/releases) |
 
 每个适配仓库的 `README-LMili.md` 写明原仓、协议、适配改动、已知限制与验证口径；
