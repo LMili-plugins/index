@@ -12,19 +12,32 @@ LMili 稳定后，适配改动将以 PR 形式回馈各插件原仓库。
 | 插件 | 说明 | 协议 | 原仓库 | 适配仓库 | 下载 |
 |---|---|---|---|---|---|
 | AdvancedBan | 封禁/禁言管理 | GPL-3.0 | [DevLeoko/AdvancedBan](https://github.com/DevLeoko/AdvancedBan) | [LMili-plugins/AdvancedBan](https://github.com/LMili-plugins/AdvancedBan) | [Releases](https://github.com/LMili-plugins/AdvancedBan/releases) |
+| AuraSkills | RPG 技能与属性系统 | GPL-3.0 | [Archy-X/AuraSkills](https://github.com/Archy-X/AuraSkills) | [LMili-plugins/AuraSkills](https://github.com/LMili-plugins/AuraSkills) | [Releases](https://github.com/LMili-plugins/AuraSkills/releases) |
+| AuthMeReloaded | 离线服登录认证与防bot | GPL-3.0 | [AuthMe/AuthMeReloaded](https://github.com/AuthMe/AuthMeReloaded) | [LMili-plugins/AuthMeReloaded](https://github.com/LMili-plugins/AuthMeReloaded) | [Releases](https://github.com/LMili-plugins/AuthMeReloaded/releases) |
+| BlueMap | 3D 网页世界地图渲染器 | MIT | [BlueMap-Minecraft/BlueMap](https://github.com/BlueMap-Minecraft/BlueMap) | [LMili-plugins/BlueMap](https://github.com/LMili-plugins/BlueMap) | [Releases](https://github.com/LMili-plugins/BlueMap/releases) |
 | ChestSort | 箱子自动整理 | GPL-3.0 | [mfnalex/ChestSort](https://github.com/mfnalex/ChestSort) | [LMili-plugins/ChestSort](https://github.com/LMili-plugins/ChestSort) | [Releases](https://github.com/LMili-plugins/ChestSort/releases) |
 | Chunky | 区块预生成 | GPL-3.0 | [pop4959/Chunky](https://github.com/pop4959/Chunky) | [LMili-plugins/Chunky](https://github.com/LMili-plugins/Chunky) | [Releases](https://github.com/LMili-plugins/Chunky/releases) |
 | DecentHolograms | 全息显示 | GPL-3.0 | [DecentSoftware-eu/DecentHolograms](https://github.com/DecentSoftware-eu/DecentHolograms) | [LMili-plugins/DecentHolograms](https://github.com/LMili-plugins/DecentHolograms) | [Releases](https://github.com/LMili-plugins/DecentHolograms/releases) |
 | ExcellentCrates | 抽奖箱 | GPL-3.0 | [nulli0n/ExcellentCrates-spigot](https://github.com/nulli0n/ExcellentCrates-spigot) | [LMili-plugins/ExcellentCrates](https://github.com/LMili-plugins/ExcellentCrates) | [Releases](https://github.com/LMili-plugins/ExcellentCrates/releases) |
+| FreedomChat | 禁用 1.19+ 聊天举报 | GPL-3.0 | [e-im/FreedomChat](https://github.com/e-im/FreedomChat) | [LMili-plugins/FreedomChat](https://github.com/LMili-plugins/FreedomChat) | [Releases](https://github.com/LMili-plugins/FreedomChat/releases) |
+| Grim | 异步预测式反作弊（需 PacketEvents） | GPL-3.0 | [GrimAnticheat/Grim](https://github.com/GrimAnticheat/Grim) | [LMili-plugins/Grim](https://github.com/LMili-plugins/Grim) | [Releases](https://github.com/LMili-plugins/Grim/releases) |
 | GSit | 坐下/躺下动作 | GPL-3.0 | [Gecolay/GSit](https://github.com/Gecolay/GSit) | [LMili-plugins/GSit](https://github.com/LMili-plugins/GSit) | [Releases](https://github.com/LMili-plugins/GSit/releases) |
+| Harbor | 多人睡眠投票跳过夜晚 | MIT | [nkomarn/Harbor](https://github.com/nkomarn/Harbor) | [LMili-plugins/Harbor](https://github.com/LMili-plugins/Harbor) | [Releases](https://github.com/LMili-plugins/Harbor/releases) |
 | LagMonitor | 服务器性能监控 | MIT | [TuxCoding/LagMonitor](https://github.com/TuxCoding/LagMonitor) | [LMili-plugins/LagMonitor](https://github.com/LMili-plugins/LagMonitor) | [Releases](https://github.com/LMili-plugins/LagMonitor/releases) |
+| minecraft-prometheus-exporter | Prometheus 指标导出 | MIT | [sladkoff/minecraft-prometheus-exporter](https://github.com/sladkoff/minecraft-prometheus-exporter) | [LMili-plugins/minecraft-prometheus-exporter](https://github.com/LMili-plugins/minecraft-prometheus-exporter) | [Releases](https://github.com/LMili-plugins/minecraft-prometheus-exporter/releases) |
 | Minepacks | 背包扩容 | GPL-3.0 | [GeorgH93/Minepacks](https://github.com/GeorgH93/Minepacks) | [LMili-plugins/Minepacks](https://github.com/LMili-plugins/Minepacks) | [Releases](https://github.com/LMili-plugins/Minepacks/releases) |
+| MiniMOTD | MiniMessage 服务器列表 MOTD | MIT | [jpenilla/MiniMOTD](https://github.com/jpenilla/MiniMOTD) | [LMili-plugins/MiniMOTD](https://github.com/LMili-plugins/MiniMOTD) | [Releases](https://github.com/LMili-plugins/MiniMOTD/releases) |
+| nightcore | ExcellentCrates 前置库 | GPL-3.0 | [nulli0n/nightcore-spigot](https://github.com/nulli0n/nightcore-spigot) | [LMili-plugins/nightcore](https://github.com/LMili-plugins/nightcore) | [Releases](https://github.com/LMili-plugins/nightcore/releases) |
 | NoteBlockAPI | 音符盒音乐 API | LGPL-3.0 | [koca2000/NoteBlockAPI](https://github.com/koca2000/NoteBlockAPI) | [LMili-plugins/NoteBlockAPI](https://github.com/LMili-plugins/NoteBlockAPI) | [Releases](https://github.com/LMili-plugins/NoteBlockAPI/releases) |
 | Pl3xMap | 网页地图 | MIT | [granny/Pl3xMap](https://github.com/granny/Pl3xMap) | [LMili-plugins/Pl3xMap](https://github.com/LMili-plugins/Pl3xMap) | [Releases](https://github.com/LMili-plugins/Pl3xMap/releases) |
+| PlaceholderAPI | 占位符 API 框架 | GPL-3.0 | [PlaceholderAPI/PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) | [LMili-plugins/PlaceholderAPI](https://github.com/LMili-plugins/PlaceholderAPI) | [Releases](https://github.com/LMili-plugins/PlaceholderAPI/releases) |
+| Plan | 玩家与服务器数据分析 | LGPL-3.0 | [plan-player-analytics/Plan](https://github.com/plan-player-analytics/Plan) | [LMili-plugins/Plan](https://github.com/LMili-plugins/Plan) | [Releases](https://github.com/LMili-plugins/Plan/releases) |
+| QuickShop-Hikari | 箱子商店经济插件 | GPL-3.0 / AGPL-3.0 | [QuickShop-Community/QuickShop-Hikari](https://github.com/QuickShop-Community/QuickShop-Hikari) | [LMili-plugins/QuickShop-Hikari](https://github.com/LMili-plugins/QuickShop-Hikari) | [Releases](https://github.com/LMili-plugins/QuickShop-Hikari/releases) |
+| SkinsRestorer | 离线服皮肤恢复与更换 | GPL-3.0 | [SkinsRestorer/SkinsRestorer](https://github.com/SkinsRestorer/SkinsRestorer) | [LMili-plugins/SkinsRestorer](https://github.com/LMili-plugins/SkinsRestorer) | [Releases](https://github.com/LMili-plugins/SkinsRestorer/releases) |
 | TradeSystem | 玩家交易 | MIT | [erikzimmermann/TradeSystem](https://github.com/erikzimmermann/TradeSystem) | [LMili-plugins/TradeSystem](https://github.com/LMili-plugins/TradeSystem) | [Releases](https://github.com/LMili-plugins/TradeSystem/releases) |
+| ViaBackwards | 旧版本客户端连接新版本服务端（需适配版 ViaVersion） | GPL-3.0 | [ViaVersion/ViaBackwards](https://github.com/ViaVersion/ViaBackwards) | [LMili-plugins/ViaBackwards](https://github.com/LMili-plugins/ViaBackwards) | [Releases](https://github.com/LMili-plugins/ViaBackwards/releases) |
+| ViaVersion | 新版本客户端连接旧版本服务端 | GPL-3.0 | [ViaVersion/ViaVersion](https://github.com/ViaVersion/ViaVersion) | [LMili-plugins/ViaVersion](https://github.com/LMili-plugins/ViaVersion) | [Releases](https://github.com/LMili-plugins/ViaVersion/releases) |
 | WorldGuardExtraFlags | WorldGuard 额外区域标志 | MIT | [aromaa/WorldGuardExtraFlags](https://github.com/aromaa/WorldGuardExtraFlags) | [LMili-plugins/WorldGuardExtraFlags](https://github.com/LMili-plugins/WorldGuardExtraFlags) | [Releases](https://github.com/LMili-plugins/WorldGuardExtraFlags/releases) |
-| minecraft-prometheus-exporter | Prometheus 指标导出 | MIT | [sladkoff/minecraft-prometheus-exporter](https://github.com/sladkoff/minecraft-prometheus-exporter) | [LMili-plugins/minecraft-prometheus-exporter](https://github.com/LMili-plugins/minecraft-prometheus-exporter) | [Releases](https://github.com/LMili-plugins/minecraft-prometheus-exporter/releases) |
-| nightcore | ExcellentCrates 前置库 | GPL-3.0 | [nulli0n/nightcore-spigot](https://github.com/nulli0n/nightcore-spigot) | [LMili-plugins/nightcore](https://github.com/LMili-plugins/nightcore) | [Releases](https://github.com/LMili-plugins/nightcore/releases) |
 
 每个适配仓库的 `README-LMili.md` 写明原仓、协议、适配改动、已知限制与验证口径；
 发布页 jar 由各仓库 CI 构建。未做实机运行验证的插件会在其 README 中如实标注。
@@ -32,7 +45,7 @@ LMili 稳定后，适配改动将以 PR 形式回馈各插件原仓库。
 ## 使用
 
 到对应插件的 Releases 下载 jar，放入 LMili 服务端 `plugins/` 即可。
-ExcellentCrates 需同时安装适配版 nightcore。
+ExcellentCrates 需同时安装适配版 nightcore；ViaBackwards 需同时安装适配版 ViaVersion；Grim 需 PacketEvents。
 
 ## 提交 Issue
 
