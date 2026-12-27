@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LMili-plugins · LMili 适配插件索引</title>
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="description" content="已适配 LMili 统一调度的开源插件索引：仓库、原仓与下载指引。">
 <style>
 :root{--bg:#faf9f7;--surface:#fff;--text:#23201c;--muted:#6f6a61;--border:#e6e1d8;--accent:#5b5bd6;--chip:#efedf8}
@@ -12,6 +13,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible,#theme:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px 64px}
 header{padding:56px 0 8px;display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
 h1{font-size:clamp(28px,5vw,40px);margin:0 0 8px;letter-spacing:-.02em}
@@ -51,7 +53,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--border);color
 
 <div class="tools">
   <input id="q" type="search" placeholder="搜索插件名、用途或协议…" autocomplete="off">
-  <p class="count" id="count"></p>
+  <p class="count" id="count" aria-live="polite"></p>
 </div>
 
 <main class="grid" id="grid"></main>
@@ -107,7 +109,7 @@ function render(list){
    `<a href="https://github.com/LMili-plugins/${name}">适配仓库</a>`+
    `<a href="https://github.com/LMili-plugins/${name}/releases">下载 jar</a>`+
    `<a href="https://github.com/${upstream}">原仓库</a></nav></article>`).join('');
-  count.textContent=`共 ${list.length} 个插件`;
+  count.textContent=list.length===PLUGINS.length?`共 ${PLUGINS.length} 个插件`:`找到 ${list.length} 个（共 ${PLUGINS.length} 个）`;
   empty.style.display=list.length?'none':'block';
 }
 render(PLUGINS);
@@ -121,7 +123,7 @@ function syncBtn(){btn.textContent=(root.dataset.theme==='dark'||
 btn.addEventListener('click',()=>{
   const dark=root.dataset.theme==='dark'||
    (!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
-  root.dataset.theme=dark?'light':'dark';syncBtn();
+  root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}syncBtn();
 });
 syncBtn();
 </script>

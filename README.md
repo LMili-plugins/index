@@ -5,7 +5,7 @@ LMili 适配插件的索引仓库。组织 [LMili-plugins](https://github.com/LM
 通用插件在 `lmili.json` 中声明 `mainClass` 供 LMili 检查，原仓库 LICENSE 与署名保留。
 LMili 稳定后，适配改动将以 PR 形式回馈各插件原仓库。
 
-网页版索引：见本仓库 `index.html`（GitHub Pages 启用后访问）。
+网页版索引：https://lmili-plugins.github.io/index/
 
 ## 插件索引
 
